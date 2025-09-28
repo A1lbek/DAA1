@@ -1,0 +1,6 @@
+Select vs Sort took 51 ms, depth=11
+Closest Pair took 16 ms, depth=10
+Select vs Sort took 62 ms, depth=12
+Closest Pair took 20 ms, depth=10
+Select vs Sort took 56 ms, depth=11
+Closest Pair took 13 ms, depth=10

@@ -1,0 +1,6 @@
+n,k,select_time_ms,select_comparisons,select_depth,sort_time_ms,merge_comparisons,merge_depth,quick_comparisons,quick_depth
+10000,9671,10,20208,11,10,128131,11,161394,10
+n,k,select_time_ms,select_comparisons,select_depth,sort_time_ms,merge_comparisons,merge_depth,quick_comparisons,quick_depth
+10000,2336,12,19934,12,11,127670,11,166269,8
+n,k,select_time_ms,select_comparisons,select_depth,sort_time_ms,merge_comparisons,merge_depth,quick_comparisons,quick_depth
+10000,3877,9,19992,11,9,127815,11,161375,8
